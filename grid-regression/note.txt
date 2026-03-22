@@ -1,0 +1,25 @@
+export ANTHROPIC_API_KEY=sk-kimi-
+export ENABLE_TOOL_SEARCH=false
+
+
+python grid.py --symbol 002837 --start_date 2025-01-01 --end_date 2025-12-30 --grid_up_pct 0.08 --grid_down_pct 0.08 --unit_cash 10000 --total_units 100 --buy_strategy by_latest_sell
+
+python grid.py --symbol 518880 --start_date 2025-01-01 --end_date 2025-12-30 --grid_up_pct 0.02 --grid_down_pct 0.02 --unit_cash 10000 --total_units 100 --buy_strategy by_latest_sell
+
+
+黄金
+2%
+回测结束资金: 106774.81
+1%
+回测结束资金: 110403.29
+
+
+ywk 
+2%
+回测结束资金: 1009755.07
+5%
+回测结束资金: 1023731.11
+6%
+回测结束资金: 1034885.64
+8%
+回测结束资金: 1035986.22
