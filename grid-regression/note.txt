@@ -1,6 +1,7 @@
 export ANTHROPIC_API_KEY=sk-kimi-
 export ENABLE_TOOL_SEARCH=false
 
+source myenv/bin/activate
 
 python grid.py --symbol 002837 --start_date 2025-01-01 --end_date 2025-12-30 --grid_up_pct 0.08 --grid_down_pct 0.08 --unit_cash 10000 --total_units 100 --buy_strategy by_latest_sell
 
